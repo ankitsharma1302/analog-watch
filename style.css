@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:black;
+}
+
+.clock{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:#2c2f36;
+    position:relative;
+    box-shadow:0 0 30px #00ffcc;
+}
+
+/* center dot */
+.center{
+    width:15px;
+    height:15px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:10;
+}
+
+/* hands */
+.hand{
+    position:absolute;
+    bottom:50%;
+    left:50%;
+    transform-origin:bottom;
+    transform:translateX(-50%);
+    z-index:5;
+}
+
+.hour{
+    width:5px;
+    height:80px;
+    background:#00eaff;
+}
+
+.minute{
+    width:4px;
+    height:110px;
+    background:#ff4d88;
+}
+
+.second{
+    width:3px;
+    height:130px;
+    background:#00ffcc;
+}
+
+/* numbers */
+.numbers span{
+    position:absolute;
+    top:50%;
+    left:50%;
+    color:white;
+    font-size:18px;
+    transform:translate(-50%, -50%) rotate(calc(30deg * var(--i))) translateY(-140px) rotate(calc(-30deg * var(--i)));
+}
+
+/* digital clock */
+.digital{
+    position:absolute;
+    bottom:80px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#1e2127;
+    padding:10px 20px;
+    border-radius:10px;
+    color:#00ffcc;
+    box-shadow:0 0 10px black;
+}
+
+#seconds{
+    color:#ff4d88;
+}
